@@ -1,25 +1,25 @@
 {
-  "version": "2.8.31",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.31/HB_BIM_Tools_v2.8.31_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.31（測試版）：「管線避讓」新增「自動避讓」（選管線自動找碰撞並翻彎）；圖模自檢設定視窗改版（按鈕、來源 A／B 並排、高度換算）。",
-  "releaseDate": "2026-11-30T18:00:00+08:00",
+  "version": "2.8.32",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.32/HB_BIM_Tools_v2.8.32_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.32（測試版）：CAD 圖紙合併修正新版 AutoCAD 2026 交付失敗（ASC initialization failed）；中文帳號搭配新版 AutoCAD 2026 找不到出圖裝置時說明處理方式；AutoCAD 2024 與背景處理失敗時顯示實際原因。",
+  "releaseDate": "2026-12-01T04:00:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "ACC089E9E3AFB62AC39F32C52F78C089031C43B697E4A8ECAE440ECAEA06C18F",
+  "sha256": "0AF495D348E6D3B1F922F685CC526641F469904C4783907AD59EF34ACC996A8D",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.31/HB_BIM_Tools_v2.8.31_Revit2024_update.zip",
-      "sha256": "610900401E7804F205BBEE3985E3DDA5028F60A3DE238FEB36283A0EDDD642A1",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.32/HB_BIM_Tools_v2.8.32_Revit2024_update.zip",
+      "sha256": "BDFD7A3F6E27F47C6AFA69D454DE1363D35DAADDBB94C77DBE798910E54D3976",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.31/HB_BIM_Tools_v2.8.31_Revit2025_update.zip",
-      "sha256": "FAA6AA761AD0A99C4942A2C06A4928FA4C2D3F94A069585FEFB62E825975B642",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.32/HB_BIM_Tools_v2.8.32_Revit2025_update.zip",
+      "sha256": "3F6F4DBAB7A3F64E62527E748DBBEDC591CC71961FFC0FB7EDDBA973399309B7",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.31/HB_BIM_Tools_v2.8.31_Revit2026_update.zip",
-      "sha256": "B8BF0AE5476B4BA2B90C637F304EFE6DF09B6C62567009C4F546B85898908E81",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.32/HB_BIM_Tools_v2.8.32_Revit2026_update.zip",
+      "sha256": "1C4A1F32EDE2B45299389DF5FD206A9E967B6AE450AD3ED2837C45D53F45DDC5",
       "minLoader": 1
     }
   },
