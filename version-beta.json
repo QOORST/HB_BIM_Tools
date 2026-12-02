@@ -1,25 +1,25 @@
 {
-  "version": "2.8.40",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.40/HB_BIM_Tools_v2.8.40_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.40（測試版）：修訂雲形分色新增「本專案自動上色」、從屬視圖一起上色；套管數量表同步加速；含圖模自檢「建築對結構」。",
-  "releaseDate": "2026-12-02T19:00:00+08:00",
+  "version": "2.8.43",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.43（測試版）：建築／結構標註支援剖面、立面（軸線間距、層高、梁深、版厚）與軸線標頭；修正修訂雲形分色視窗右側被截掉。",
+  "releaseDate": "2026-12-02T22:30:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "BA3E204A93C0C17E0F75231632BA392FB253FECC8694D9C883ABFA8C56A1B98A",
+  "sha256": "D1B9B96CCB5E8D756AA1DD816C97215C6B2105ED11DBB25FFECBADF985EC9430",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.40/HB_BIM_Tools_v2.8.40_Revit2024_update.zip",
-      "sha256": "94FD9C24513A735A532215436B9C3D5BA8F750999E7524361EE2943C9FEE85D3",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2024_update.zip",
+      "sha256": "5F750260E7B350A87A7831CCF285927F8BD7CB0C21E2C1068CD04CA3C1E842D4",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.40/HB_BIM_Tools_v2.8.40_Revit2025_update.zip",
-      "sha256": "309131F90443EEC5D0FB055AB8C0B8DD9B5097ECE7ED6F376536C184ED90D408",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2025_update.zip",
+      "sha256": "45096CD642E67B92B2A18C7B2A3EDD1F16A4CFAD181A0994EAF43217325A1470",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.40/HB_BIM_Tools_v2.8.40_Revit2026_update.zip",
-      "sha256": "09206FFD0505226D4C96BFC4AA737FB3BA55E8A31CC23E80C5D3F38488E15C8B",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2026_update.zip",
+      "sha256": "058E56318D7111D3E2E35ED7E3ED3A453CBDEE315FC255D4E8DED00EAB22D598",
       "minLoader": 1
     }
   },
