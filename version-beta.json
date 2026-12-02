@@ -1,25 +1,25 @@
 {
-  "version": "2.8.43",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.43（測試版）：建築／結構標註支援剖面、立面（軸線間距、層高、梁深、版厚）與軸線標頭；修正修訂雲形分色視窗右側被截掉。",
-  "releaseDate": "2026-12-02T22:30:00+08:00",
+  "version": "2.8.44",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.44/HB_BIM_Tools_v2.8.44_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.44（測試版）：管線避讓新增「翻高（含後段）」，後段管線、支管一起升降，立管自動伸長；翻彎角度可選 60° 或自訂；新增水平偏移；可一次選多支管成組翻高。",
+  "releaseDate": "2026-12-03T10:00:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "D1B9B96CCB5E8D756AA1DD816C97215C6B2105ED11DBB25FFECBADF985EC9430",
+  "sha256": "FA547C6641FE9D60B34C95B027586CFF1C08AC45A3AE74EBE6B84BDE8BDECABB",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2024_update.zip",
-      "sha256": "5F750260E7B350A87A7831CCF285927F8BD7CB0C21E2C1068CD04CA3C1E842D4",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.44/HB_BIM_Tools_v2.8.44_Revit2024_update.zip",
+      "sha256": "5321FB32EAD18DC2A4972B93D91F0A6DC979390151E929365059C675B9887963",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2025_update.zip",
-      "sha256": "45096CD642E67B92B2A18C7B2A3EDD1F16A4CFAD181A0994EAF43217325A1470",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.44/HB_BIM_Tools_v2.8.44_Revit2025_update.zip",
+      "sha256": "5FE95A320617211500D9A695E5EFCA5F0AFC5807FDD04FB95D3857E8B0A41B8B",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.43/HB_BIM_Tools_v2.8.43_Revit2026_update.zip",
-      "sha256": "058E56318D7111D3E2E35ED7E3ED3A453CBDEE315FC255D4E8DED00EAB22D598",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.44/HB_BIM_Tools_v2.8.44_Revit2026_update.zip",
+      "sha256": "3D86CD26AA5DE08439EEC7E1D3FD0325B9EA42CF35091CBA4EBB83A012F403AF",
       "minLoader": 1
     }
   },
