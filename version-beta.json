@@ -1,25 +1,25 @@
 {
-  "version": "2.8.48",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.48/HB_BIM_Tools_v2.8.48_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.48（測試版）：建築／結構標註改版，可選構件（軸線、柱、梁、樓板開口、牆）單獨標，或一鍵標整張軀體圖／牆位開口圖；方向按鈕共用，柱兩向都標，可加柱寬總長；修正切齊柱漏標、牆位放樣尺寸一上一下，外牆放建築物外側；選取只選得到要標的構件。",
-  "releaseDate": "2026-12-04T12:00:00+08:00",
+  "version": "2.8.49",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.49/HB_BIM_Tools_v2.8.49_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.49（測試版）：牆位放樣新增「房間內牆面到牆面淨距」，依空間分組標在房內，相鄰空間連成一串；隔間牆淨距從既有 RC 牆面量起。每道牆仍標牆面到最近軸線及沿牆的牆端、門窗開口；可在「牆」設定取消勾選。",
+  "releaseDate": "2026-12-06T01:00:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "6F8B9E3D53E7C8C6D58E6F4AFAE910845AE1814DE239AD5CAD7370EA197B5C21",
+  "sha256": "A092BE8B1F00983EB16377E0963F738573D1EA2005F184022E522894204CC110",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.48/HB_BIM_Tools_v2.8.48_Revit2024_update.zip",
-      "sha256": "F6D4801D58C18A0B71C648C3EC765348B059A51D332A85C77E88EE5417554507",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.49/HB_BIM_Tools_v2.8.49_Revit2024_update.zip",
+      "sha256": "97955E05C6082A205D1D218FFBCFD52D9FA5D2A020D50248AB4325DE2B009B36",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.48/HB_BIM_Tools_v2.8.48_Revit2025_update.zip",
-      "sha256": "2451401FEFC7B3ED665FEF0A8C2C83CF5B38FD029628B1432F2C7AC543735300",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.49/HB_BIM_Tools_v2.8.49_Revit2025_update.zip",
+      "sha256": "010E91F873BA9824F63427F430079C977D6DB49F742C2ABA5BFC7054FD2A93B2",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.48/HB_BIM_Tools_v2.8.48_Revit2026_update.zip",
-      "sha256": "1F9D4C0486C60AB84984B17D43C2DD89431ADCCCE6B7F5BBE76D15B777006C63",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.49/HB_BIM_Tools_v2.8.49_Revit2026_update.zip",
+      "sha256": "672A69AF34E8FDE0D7A925B806774419BCC947927BA991C5DFFDD20A629E2B12",
       "minLoader": 1
     }
   },
