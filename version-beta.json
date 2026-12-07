@@ -1,25 +1,25 @@
 {
-  "version": "2.8.58",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.58/HB_BIM_Tools_v2.8.58_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.58（測試版）：自動標籤「排到圖外四周」引線改直角（沿梁走再直拉到標籤、不交叉），每側最多兩列、太擠移到鄰側；新增「依標籤內容分色」。",
-  "releaseDate": "2026-12-08T01:45:00+08:00",
+  "version": "2.8.59",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.59/HB_BIM_Tools_v2.8.59_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.59（測試版）：自動標籤「排到圖外四周」改為就近優先，梁旁放得下的留在梁旁、放不下的才排外圍；外圍排滿時多排置中，不再拉到遠處。",
+  "releaseDate": "2026-12-08T02:15:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "C81446F076EFB559766461718CAB8531B358FE5317199E4284B43AE19D7FD9A1",
+  "sha256": "67BB14D3EA010CE8526E2DCCA4AB7F57B055960A06E70B4D925929975EA84568",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.58/HB_BIM_Tools_v2.8.58_Revit2024_update.zip",
-      "sha256": "3E3FA31D8E690B68DA031086EE454119FC0867A6DA957EA0F7720B4899FE6CF1",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.59/HB_BIM_Tools_v2.8.59_Revit2024_update.zip",
+      "sha256": "B2DF1BCF6DD18F0CA9B0FA5420F99130A65625CFA4FF399248EBCF56E7E19887",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.58/HB_BIM_Tools_v2.8.58_Revit2025_update.zip",
-      "sha256": "A4618E8FEDD6F00635754C4E427EF55F40E4D58A1B0AF8F238BB75802B621DA8",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.59/HB_BIM_Tools_v2.8.59_Revit2025_update.zip",
+      "sha256": "C1AF206A2E557A6BF62BB3936E44A67C242813281C406E7C33547C14BD933153",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.58/HB_BIM_Tools_v2.8.58_Revit2026_update.zip",
-      "sha256": "2752AF160E89C5CF7A1171EBA92627F2AFA124776EE240EA73331196633193AB",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.59/HB_BIM_Tools_v2.8.59_Revit2026_update.zip",
+      "sha256": "792BEBB7596498178505744DA3C1531970B406CBD47A39B8D79193A2D3294857",
       "minLoader": 1
     }
   },
