@@ -1,25 +1,25 @@
 {
-  "version": "2.8.67",
-  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.67/HB_BIM_Tools_v2.8.67_CAD2024_2026_RC1_20261120_Setup.exe",
-  "releaseNotes": "2.8.67（測試版）：自訂 COBie 固定帶出設備編號與樓層，可只匯出選取的設備或勾選樓層；COBie 匯入空白不清除原值；天花板骨料 3D 排法（置中、起始邊、對齊點、CAD 分割圖）。",
-  "releaseDate": "2026-12-17T08:00:00+08:00",
+  "version": "2.8.70",
+  "downloadUrl": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.70/HB_BIM_Tools_v2.8.70_CAD2024_2026_RC1_20261120_Setup.exe",
+  "releaseNotes": "2.8.70（測試版）：自動模板大幅加快（一層 249 構件約 19 分→50 秒）；修正樓板接梁處模板長進樓板／梁、梁側只剩一段外露時沒長；生成結果分列成功、部分、零生成、失敗、不需模板；模板面積統一為體積÷板厚，主體改過的舊模板標可能過期。另含教材錄製全工具可錄、末端清潔口預設 45° 斜上。",
+  "releaseDate": "2027-01-01T08:00:00+08:00",
   "isCritical": false,
   "minimumVersion": "2.0.0",
-  "sha256": "888796BD16465DC1419DFF5F38AC650B105A3772098BA9C13F1D6E967761E4C3",
+  "sha256": "5BCE76FEBF48F6660CE62A2EF36910D8BC07DA54912BA17D7F91125C82411C5A",
   "packages": {
     "2024": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.67/HB_BIM_Tools_v2.8.67_Revit2024_update.zip",
-      "sha256": "76A6C12F6CB5C5896D46DB4B8B1D5A61ACFD2958F0890DC218648A47D186D4DF",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.70/HB_BIM_Tools_v2.8.70_Revit2024_update.zip",
+      "sha256": "941A2E4EFDE2FC326D6C4228ABB7262E44478FA58C82D88610CEA54841815225",
       "minLoader": 1
     },
     "2025": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.67/HB_BIM_Tools_v2.8.67_Revit2025_update.zip",
-      "sha256": "179AA23DDB1612651420697AD7D8CECBEBA74E589CE3B59AF49A4C4E576AEDB0",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.70/HB_BIM_Tools_v2.8.70_Revit2025_update.zip",
+      "sha256": "7A29D013C013B3E4C3EAF1F0D909CCB46ACA3F498B47B89FB8865ED3B209AF07",
       "minLoader": 1
     },
     "2026": {
-      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.67/HB_BIM_Tools_v2.8.67_Revit2026_update.zip",
-      "sha256": "634C3A68C368CC5149A37117E3C811AD267B0F7396DF67B43DB726C67EBA4A7A",
+      "url": "https://github.com/QOORST/HB_BIM_Tools/releases/download/v2.8.70/HB_BIM_Tools_v2.8.70_Revit2026_update.zip",
+      "sha256": "9107708FA605446E78E076533898460C882D7D166B74D15B2155D3531E4646FA",
       "minLoader": 1
     }
   },
